@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build outputs
+build/
+dist/
+*.exe
+*.msi
+*.zip
+
+# Secrets / local config
+.env
+.env.*
+*.key
+*.pem
+*.secret
+user_data/
+logs/
+sessions/
+*.sqlite
+*.db
+
+# Statement files and exports
+*.pdf
+*.xlsx
+*.csv
+
+# Project-specific local artifacts
+.finflow_mcr_*
+app.log
+
